@@ -5,7 +5,8 @@
 - **Lớp:** HCM-KS25-CNTT5
 - **Link repository:** https://github.com/IT301A-KS25-HCM/HCM_KS25_CNTT5_CTDL-GT_H01
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** claude.ai
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** 
+https://claude.ai/share/9a739c27-ef0c-4be3-838b-d2a6c42befbb
 
 ## 4.6. Máy rời hàng chờ
 
